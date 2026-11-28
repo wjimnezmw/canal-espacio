@@ -1,0 +1,28 @@
+# Entornos y secretos
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Medios generados y descargas
+downloads/
+*.zip
+*.iso
+
+# Copias
+*copia*
+*Copia*
+*Copy*
+*BKP*
+*backup*
+
+# Sistema
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
