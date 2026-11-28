@@ -1,3 +1,6 @@
+# VUZA es un checkout de un proyecto de terceros (AliRash3ed). No se versiona aquí.
+vuza/
+
 # Entornos y secretos
 .venv/
 venv/

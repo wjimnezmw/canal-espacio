@@ -2,7 +2,7 @@
 
 Material de un canal de documentales cortos sobre exploración espacial: guiones para leer en voz alta, notas de investigación y prompts de redacción.
 
-La carpeta `vuza` es una copia local de [VUZA](https://github.com/AliRash3ed/VUZA-Free-AI-Video-Creator-and-Pinterest-Video-Scraper) (MIT, AliRash3ed). Sirve para armar video a partir de un guion. No es código de este canal. Su licencia y su explicación están en `vuza/LICENSE` y `vuza/README.md`.
+En este equipo puede existir la carpeta `vuza`, una copia local de [VUZA](https://github.com/AliRash3ed/VUZA-Free-AI-Video-Creator-and-Pinterest-Video-Scraper) (MIT, AliRash3ed), para armar video a partir de un guion. No forma parte de este repositorio: es código de otra persona y ya tiene su propio Git.
 
 ## Cómo se usa
 
@@ -29,6 +29,5 @@ py -3 -m venv .venv
 | `guiones/` | Textos listos para narrar |
 | `investigacion/` | Notas de respaldo de cada tema |
 | `prompts/` | Instrucciones de redacción e investigación |
-| `vuza/` | Herramienta de video de terceros |
 
-No se suben el entorno virtual, las descargas ni los videos generados.
+`vuza/` no se sube. Si la carpeta está en el equipo, su entorno virtual y sus descargas tampoco.
